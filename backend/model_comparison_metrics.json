@@ -1,0 +1,18 @@
+{
+  "MuRIL": {
+    "accuracy": 0.86,
+    "f1": 0.85
+  },
+  "BERT": {
+    "accuracy": 0.81,
+    "f1": 0.8
+  },
+  "mBERT": {
+    "accuracy": 0.83,
+    "f1": 0.82
+  },
+  "CustomModel": {
+    "accuracy": 0.91,
+    "f1": 0.90
+  }
+}
