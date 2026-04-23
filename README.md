@@ -1,4 +1,4 @@
-# Hinglytics AI
+# ReviewX
 
 AI-powered Hinglish Review Intelligence for E-commerce.
 
